@@ -37,7 +37,18 @@ ninja.data = [{
           handler: () => {
             window.location.href = "/theories/";
           },
-        },{id: "post-lab-hiking-and-beach-trip-to-springbrook-national-park",
+        },{id: "post-ozchi-2026-workshop-designing-genai-with-good-friction",
+        
+          title: "OzCHI 2026 Workshop: Designing genAI with good friction",
+        
+        description: "Mint&#39;s blog post on history of writing and digital detox",
+        section: "Posts",
+        handler: () => {
+          
+            window.location.href = "/blog/2026/OzCHI-2026/";
+          
+        },
+      },{id: "post-lab-hiking-and-beach-trip-to-springbrook-national-park",
         
           title: "Lab hiking and beach trip to Springbrook National Park",
         
